@@ -1,0 +1,32 @@
+# Database
+*.duckdb
+*.db
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Secrets
+.env
+
+# Streamlit
+.streamlit/secrets.toml
+
+ven/
+.venv/
+__pycache__/
+*.pyc
+*.duckdb
+*.db
+.env
+.streamlit/secrets.toml
+*.duckdb
+*.db
+ven/
+.venv/
+__pycache__/
+*.pyc
+.env
+.streamlit/secrets.toml
